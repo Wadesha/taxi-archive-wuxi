@@ -1,0 +1,2 @@
+# 大文本 CSV：统一 LF 换行，跳过 diff（3GB 仓库 diff 无意义且拖慢）
+*.csv text eol=lf -diff
