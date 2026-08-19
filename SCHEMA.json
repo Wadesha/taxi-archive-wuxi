@@ -1,0 +1,66 @@
+{
+  "dataset": "无锡 2020-07 出租车（含惯性信号）",
+  "file_pattern": "taxi-archive-wuxi/*.csv（按天分片）",
+  "delimiter": "comma",
+  "encoding": "utf-8",
+  "has_header": true,
+  "fields": [
+    {
+      "name": "vehicle_id",
+      "desc": "车辆编号（原始 id）",
+      "type": "str"
+    },
+    {
+      "name": "longitude",
+      "desc": "经度",
+      "type": "float",
+      "unit": "°E"
+    },
+    {
+      "name": "latitude",
+      "desc": "纬度",
+      "type": "float",
+      "unit": "°N"
+    },
+    {
+      "name": "timestamp",
+      "desc": "时间戳",
+      "type": "datetime",
+      "format": "YYYY-MM-DD HH:MM:SS"
+    },
+    {
+      "name": "heading_deg",
+      "desc": "方向",
+      "type": "float",
+      "unit": "°"
+    },
+    {
+      "name": "speed_kmh",
+      "desc": "速度",
+      "type": "float",
+      "unit": "km/h"
+    },
+    {
+      "name": "accel_x",
+      "desc": "纵向加速度",
+      "type": "int"
+    },
+    {
+      "name": "accel_y",
+      "desc": "横向加速度",
+      "type": "int"
+    },
+    {
+      "name": "accel_z",
+      "desc": "垂直加速度",
+      "type": "int"
+    },
+    {
+      "name": "yaw_rate_degps",
+      "desc": "横摆角速度",
+      "type": "int",
+      "unit": "°/s"
+    }
+  ],
+  "note": "本 SCHEMA 即归档整理标准：所有文件带统一字段标签表头、逗号分隔、UTF-8。"
+}
